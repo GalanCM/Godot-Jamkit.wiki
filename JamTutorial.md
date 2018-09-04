@@ -53,3 +53,5 @@ func start_tutorial():
   emit_signal("next_tutorial")
 ...
 ```
+
+Note that tutorial nodes will automatically `hide()` when the JamTutorial is added to the scene, `show()` when before `start_tutorial()` is called, and `hide()` again after the `next_tutorial` signal is received. Any other effects are up the the developer.

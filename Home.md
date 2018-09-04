@@ -1,1 +1,10 @@
-Welcome to the Godot-Jamkit wiki!
+# Getting Started
+
+## Installation
+TODO
+
+## The nodes
+Todo
+
+## The JamKit helper
+Todo

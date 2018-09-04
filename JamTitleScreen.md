@@ -1,4 +1,3 @@
-# JamTitleScreen
 JamTitleScreen is used, as the name suggests, for simple title screens. It displays a title screen and a prompt to "Press Any Key". Pressing a key will then load the configured Game Scene.
 
 It can be modified just like any other scene, but there are a handful of required and recommended modifications.
